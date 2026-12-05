@@ -1,0 +1,14 @@
+# Compiled Java files
+*.class
+bin/
+
+# VS Code settings
+.vscode/
+
+# Generated compressed and restored files
+output/*
+restore/*
+
+# Keep folder structure
+!output/.gitkeep
+!restore/.gitkeep
